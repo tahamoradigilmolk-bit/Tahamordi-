@@ -1,0 +1,978 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>دنیای خودرو و تیونینگ | کاتالوگ جامع خودروهای جهان، ایرانی، چینی و تیونینگ</title>
+  <meta name="description" content="مرجع تخصصی بررسی، مقایسه فنی و تیونینگ خودروهای جهان، ایرانی، چینی، نایاب و پروژه‌ای با ورود ایمیل و پنل مدیریت اختصاصی." />
+  <meta name="keywords" content="تیونینگ خودرو, مشخصات فنی خودرو, خودرو ایرانی, خودرو چینی, سوپراسپرت, JDM, داینو, سئو خودرو" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="دنیای خودرو و تیونینگ" />
+  <meta property="og:description" content="کاتالوگ جامع خودروهای جهان، ایرانی و چینی همراه با شبیه‌ساز تیونینگ و پنل مدیریت." />
+  <meta property="og:type" content="website" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "دنیای خودرو و تیونینگ",
+    "inLanguage": "fa-IR",
+    "description": "مرجع بررسی و تیونینگ خودروهای جهان، ایرانی، چینی و نایاب"
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --surface: #121826;
+      --surface-2: #182032;
+      --text: #f3f6fb;
+      --muted: #9aa7bd;
+      --accent: #f59e0b;
+      --accent-2: #38bdf8;
+      --danger: #ef4444;
+      --success: #10b981;
+      --border: rgba(255, 255, 255, 0.09);
+      --radius: 16px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Vazirmatn, system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at top right, #172238, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea {
+      font-family: inherit;
+      color: inherit;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      backdrop-filter: blur(14px);
+      background: rgba(11, 15, 23, 0.85);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-wrap {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 1.15rem;
+    }
+    .brand-badge {
+      background: linear-gradient(135deg, var(--accent), #ea580c);
+      color: #090c12;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 900;
+    }
+    .nav-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    .btn {
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      padding: 9px 14px;
+      border-radius: 11px;
+      cursor: pointer;
+      font-size: 0.88rem;
+      font-weight: 600;
+      transition: 0.2s ease;
+    }
+    .btn:hover { transform: translateY(-1px); border-color: rgba(255,255,255,0.22); }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), #d97706);
+      color: #0b0f17;
+      border: none;
+      font-weight: 800;
+    }
+    .btn-admin {
+      background: rgba(56, 189, 248, 0.14);
+      border-color: rgba(56, 189, 248, 0.45);
+      color: #7dd3fc;
+    }
+    .btn-danger {
+      background: rgba(239, 68, 68, 0.15);
+      border-color: rgba(239, 68, 68, 0.4);
+      color: #fca5a5;
+    }
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+    }
+    .hero {
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.12), rgba(56, 189, 248, 0.08));
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 28px;
+      margin-bottom: 28px;
+      display: grid;
+      grid-template-columns: 1.5fr 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+    @media (max-width: 860px) {
+      .hero { grid-template-columns: 1fr; }
+    }
+    .hero h1 { font-size: clamp(1.5rem, 3vw, 2.3rem); line-height: 1.35; margin-bottom: 10px; }
+    .hero p { color: var(--muted); font-size: 0.96rem; margin-bottom: 18px; }
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+    .stat-card {
+      background: rgba(18, 24, 38, 0.85);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+    }
+    .stat-num { font-size: 1.45rem; font-weight: 900; color: var(--accent); }
+    .stat-label { font-size: 0.82rem; color: var(--muted); }
+    .section-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin: 28px 0 16px;
+    }
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+    .chip {
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+    .chip.active {
+      background: var(--accent);
+      color: #0b0f17;
+      border-color: var(--accent);
+      font-weight: 800;
+    }
+    .toolbar {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    @media (max-width: 640px) {
+      .toolbar { grid-template-columns: 1fr; }
+    }
+    .input, select, textarea {
+      width: 100%;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 14px;
+      font-size: 0.9rem;
+    }
+    .input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+    .cars-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 18px;
+    }
+    .car-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: 0.22s ease;
+    }
+    .car-card:hover { transform: translateY(-4px); border-color: rgba(245, 158, 11, 0.45); }
+    .car-img {
+      width: 100%;
+      height: 190px;
+      object-fit: cover;
+      background: #0d1320;
+    }
+    .car-body { padding: 16px; flex: 1; display: flex; flex-direction: column; gap: 10px; }
+    .car-meta { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 0.8rem; color: var(--muted); }
+    .tag {
+      background: rgba(245, 158, 11, 0.14);
+      color: #fbbf24;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+    }
+    .tag-note {
+      background: rgba(239, 68, 68, 0.16);
+      color: #fca5a5;
+    }
+    .specs-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      background: var(--surface-2);
+      padding: 10px;
+      border-radius: 12px;
+      text-align: center;
+      font-size: 0.78rem;
+    }
+    .specs-row strong { display: block; font-size: 0.9rem; color: var(--text); }
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 22px;
+      margin-top: 26px;
+    }
+    .compare-box {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin-top: 14px;
+    }
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(4, 7, 13, 0.78);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 60;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      width: 100%;
+      max-width: 540px;
+      max-height: 90vh;
+      overflow-y: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 22px;
+    }
+    .form-grid { display: grid; gap: 12px; margin-top: 12px; }
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      background: rgba(16, 185, 129, 0.14);
+      color: #6ee7b7;
+    }
+    .comments-list { display: grid; gap: 10px; margin-top: 12px; }
+    .comment-item {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+      font-size: 0.86rem;
+    }
+    .hidden { display: none !important; }
+    .note-box {
+      background: rgba(245, 158, 11, 0.08);
+      border: 1px solid rgba(245, 158, 11, 0.3);
+      border-radius: 12px;
+      padding: 12px;
+      font-size: 0.85rem;
+      color: #fde68a;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a href="#" class="brand">
+        <span>دنیای خودرو و تیونینگ</span>
+        <span class="brand-badge">SEO + ADMIN</span>
+      </a>
+      <div class="nav-actions">
+        <span id="userStatus" class="status-pill">مهمان (ورود با ایمیل)</span>
+        <button class="btn btn-primary" onclick="openModal('authModal')">ورود / عضویت با ایمیل</button>
+        <button id="adminNavBtn" class="btn btn-admin hidden" onclick="toggleAdminPanel()">پنل مدیریت کل</button>
+        <button id="logoutBtn" class="btn btn-danger hidden" onclick="logoutUser()">خروج</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <h1>مرجع جامع مشخصات فنی و تیونینگ خودروهای جهان، ایرانی و چینی</h1>
+        <p>
+          بررسی تخصصی خودروهای سوپراسپرت، JDM، آلمانی، عضلانی، ایرانی، چینی، نایاب و پروژه‌های نکته‌دار همراه با مقایسه فنی، شبیه‌ساز استیج تیونینگ و مدیریت کامل محتوا.
+        </p>
+        <div style="display:flex; flex-wrap:wrap; gap:10px;">
+          <button class="btn btn-primary" onclick="document.getElementById('catalogSection').scrollIntoView({behavior:'smooth'})">مشاهده کاتالوگ خودروها</button>
+          <button class="btn" onclick="openModal('authModal')">ورود مدیر / کاربر با ایمیل</button>
+        </div>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-num" id="totalCarsCount">0</div>
+          <div class="stat-label">خودروی ثبت‌شده در کاتالوگ</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">8 دسته</div>
+          <div class="stat-label">جهانی، ایرانی، چینی و نکته‌دار</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">Stage 1–3</div>
+          <div class="stat-label">شبیه‌ساز تیونینگ و داینو</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">JSON-LD</div>
+          <div class="stat-label">ساختار استاندارد سئو گوگل</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="adminPanel" class="panel hidden">
+      <div class="section-header" style="margin-top:0;">
+        <div>
+          <h2>پنل مدیریت کل (Super Admin)</h2>
+          <p style="color:var(--muted); font-size:0.88rem;">دسترسی کامل به افزودن/ویرایش/حذف خودرو، یادداشت‌های نکته‌دار، کاربران، دیدگاه‌ها و خروجی سئو</p>
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:8px;">
+          <button class="btn" onclick="downloadFile('sitemap.xml', generateSitemapXml(), 'application/xml')">دانلود sitemap.xml</button>
+          <button class="btn" onclick="downloadFile('robots.txt', generateRobotsTxt(), 'text/plain')">دانلود robots.txt</button>
+          <button class="btn" onclick="downloadFile('index.html', getCleanHtml(), 'text/html')">دانلود index.html</button>
+        </div>
+      </div>
+
+      <form id="carForm" class="form-grid" onsubmit="saveCar(event)">
+        <input type="hidden" id="editCarId" />
+        <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(210px, 1fr)); gap:12px;">
+          <input class="input" id="carName" placeholder="نام خودرو (مثلاً سورن پلاس EF7 یا Supra MK4)" required />
+          <select id="carCategory">
+            <option value="ایرانی">ایرانی</option>
+            <option value="چینی">چینی</option>
+            <option value="سوپراسپرت">سوپراسپرت</option>
+            <option value="JDM">JDM ژاپنی</option>
+            <option value="آلمانی">آلمانی</option>
+            <option value="ماسل‌کار">ماسل‌کار آمریکایی</option>
+            <option value="نایاب و کلکسیونی">نایاب و کلکسیونی</option>
+            <option value="نکته‌دار و پروژه‌ای">نکته‌دار و پروژه‌ای</option>
+          </select>
+          <input class="input" id="carHp" type="number" placeholder="اسب بخار (HP)" required />
+          <input class="input" id="carTorque" type="number" placeholder="گشتاور (Nm)" required />
+          <input class="input" id="carZeroToHundred" step="0.1" type="number" placeholder="صفر تا صد (ثانیه)" required />
+          <input class="input" id="carImage" placeholder="لینک عکس خودرو (https://...) یا انتخاب فایل عکس" required />
+          <input class="input" id="carImageFile" type="file" accept="image/*" onchange="handleLocalImageUpload(event)" />
+        </div>
+        <textarea class="input" id="carTuningNote" rows="2" placeholder="نکته فنی، تیونینگ یا نکته ویژه خودرو..."></textarea>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <button type="submit" class="btn btn-primary">ذخیره خودرو در کاتالوگ</button>
+          <button type="button" class="btn" onclick="resetCarForm()">پاک کردن فرم</button>
+        </div>
+      </form>
+
+      <div style="margin-top:22px; display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:16px;">
+        <div>
+          <h3 style="margin-bottom:8px;">کاربران واردشده با ایمیل</h3>
+          <div id="adminUsersList" class="comments-list"></div>
+        </div>
+        <div>
+          <h3 style="margin-bottom:8px;">مدیریت دیدگاه‌ها</h3>
+          <div id="adminCommentsList" class="comments-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="catalogSection">
+      <div class="section-header">
+        <h2>کاتالوگ خودروها</h2>
+        <span id="visibleCarsCount" style="color:var(--muted); font-size:0.88rem;"></span>
+      </div>
+
+      <div class="filters" id="categoryFilters"></div>
+
+      <div class="toolbar">
+        <input class="input" id="searchInput" oninput="renderCatalog()" placeholder="جستجو بر اساس نام خودرو، برند یا نکته فنی..." />
+        <select id="sortSelect" onchange="renderCatalog()">
+          <option value="default">مرتب‌سازی پیش‌فرض</option>
+          <option value="hpDesc">بیشترین اسب بخار</option>
+          <option value="torqueDesc">بیشترین گشتاور</option>
+          <option value="accelAsc">سریع‌ترین صفر تا صد</option>
+        </select>
+      </div>
+
+      <div id="carsGrid" class="cars-grid"></div>
+    </section>
+
+    <section class="panel">
+      <h2>مقایسه فنی رودررو و شبیه‌ساز تیونینگ</h2>
+      <div class="compare-box">
+        <div>
+          <label style="display:block; margin-bottom:6px; font-size:0.86rem; color:var(--muted);">انتخاب خودرو برای بررسی و شبیه‌سازی داینو</label>
+          <select id="dynoCarSelect" onchange="updateDyno()"></select>
+        </div>
+        <div>
+          <label style="display:block; margin-bottom:6px; font-size:0.86rem; color:var(--muted);">سطح تیونینگ (Stage)</label>
+          <select id="stageSelect" onchange="updateDyno()">
+            <option value="0">فابریک (Stock)</option>
+            <option value="1">Stage 1 (ریمپ ECU + فیلتر و اگزوز)</option>
+            <option value="2">Stage 2 (هدرز، اینتیک، کات‌دلیت و تیونینگ)</option>
+            <option value="3">Stage 3 (تقویت داخلی موتور / توربو / سوپرشارژر)</option>
+          </select>
+        </div>
+      </div>
+      <div id="dynoResult" class="specs-row" style="margin-top:14px;"></div>
+    </section>
+
+    <section class="panel">
+      <h2>دیدگاه‌ها و تجربه‌های فنی کاربران</h2>
+      <form onsubmit="addComment(event)" style="display:grid; gap:10px; margin-top:12px;">
+        <textarea class="input" id="commentInput" rows="2" placeholder="نظر، تجربه رانندگی یا نکته فنی خود را بنویسید..." required></textarea>
+        <div>
+          <button type="submit" class="btn btn-primary">ارسال دیدگاه</button>
+        </div>
+      </form>
+      <div id="commentsList" class="comments-list"></div>
+    </section>
+  </main>
+
+  <div id="authModal" class="modal-backdrop" onclick="if(event.target===this) closeModal('authModal')">
+    <div class="modal">
+      <div style="display:flex; justify-content:space-between; align-items:center;">
+        <h3>ورود / عضویت با ایمیل</h3>
+        <button class="btn" onclick="closeModal('authModal')">بستن</button>
+      </div>
+      <p style="color:var(--muted); font-size:0.85rem; margin-top:6px;">
+        برای ورود به بخش مدیریت کل، ایمیل مدیر کل و رمز عبور + کلید امنیتی را وارد کنید. سایر ایمیل‌ها به عنوان کاربر عادی وارد می‌شوند.
+      </p>
+      <form onsubmit="handleEmailLogin(event)" class="form-grid">
+        <input class="input" id="loginEmail" type="email" placeholder="ایمیل خود را وارد کنید" required />
+        <input class="input" id="loginPassword" type="password" placeholder="رمز عبور (حداقل ۶ کاراکتر)" required />
+        <div id="adminExtraFields" class="form-grid hidden">
+          <input class="input" id="adminSecretKey" type="password" placeholder="کلید امنیتی مدیر کل" />
+          <div class="note-box">کلید امنیتی پیش‌فرض مدیر کل: <strong>TahaAdmin#2026</strong></div>
+        </div>
+        <button type="submit" class="btn btn-primary">ورود به حساب</button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    const ADMIN_EMAIL = "tahamoradigilmolk@gmail.com";
+    const ADMIN_KEY_HASH = "8f434346648f6b96df89dda901c5176b10a6d83961dd3c1ac88b59b2dc327aa4";
+    const CATEGORIES = ["همه", "ایرانی", "چینی", "سوپراسپرت", "JDM", "آلمانی", "ماسل‌کار", "نایاب و کلکسیونی", "نکته‌دار و پروژه‌ای"];
+
+    const DEFAULT_CARS = [
+      {
+        id: 1,
+        name: "سورن پلاس EF7 دوگانه‌سوز",
+        category: "ایرانی",
+        hp: 113,
+        torque: 155,
+        zeroToHundred: 11.8,
+        image: "https://commons.wikimedia.org/wiki/Special:FilePath/IKCO_Soren_Plus_01_2023-06-30.jpg?width=960",
+        tuningNote: "پروژه تقویت دریچه گاز، ریمپ اصولی و بررسی دمای آب و روغن در مسیرهای طولانی."
+      },
+      {
+        id: 2,
+        name: "پژو پارس شوتی / تقویت‌شده",
+        category: "نکته‌دار و پروژه‌ای",
+        hp: 168,
+        torque: 210,
+        zeroToHundred: 8.6,
+        image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Peugeot_Pars_%28Iran%29.jpg/960px-Peugeot_Pars_%28Iran%29.jpg",
+        tuningNote: "نکته فنی: تقویت سیستم ترمز، تعلیق و خنک‌کاری قبل از افزایش توان در پیست و جاده."
+      },
+      {
+        id: 3,
+        name: "چری تیگو ۸ پرو مکس / خودروی چینی مدرن",
+        category: "چینی",
+        hp: 254,
+        torque: 390,
+        zeroToHundred: 7.4,
+        image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Chery_Tiggo_8_Plus_01_China_2021-04-23.jpg/960px-Chery_Tiggo_8_Plus_01_China_2021-04-23.jpg",
+        tuningNote: "توجه به دمای گیربکس دوکلاچه و کیفیت بنزین در استفاده پرشتاب."
+      },
+      {
+        id: 4,
+        name: "تویوتا سوپرا MK4 (2JZ)",
+        category: "JDM",
+        hp: 326,
+        torque: 427,
+        zeroToHundred: 4.9,
+        image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Toyota_Supra_RZ_%28JZA80%29_front.jpg/960px-Toyota_Supra_RZ_%28JZA80%29_front.jpg",
+        tuningNote: "بلوک چدنی 2JZ-GTE یکی از محبوب‌ترین گزینه‌ها برای تیونینگ بوست بالا."
+      },
+      {
+        id: 5,
+        name: "پورشه ۹۱۱ توربو S",
+        category: "آلمانی",
+        hp: 640,
+        torque: 800,
+        zeroToHundred: 2.7,
+        image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Porsche_911_Turbo_S_%28992%29_%E2%80%93_f_25052024.jpg/960px-Porsche_911_Turbo_S_%28992%29_%E2%80%93_f_25052024.jpg",
+        tuningNote: "شتاب‌گیری فوق‌العاده پایدار با سیستم AWD و تیونینگ دقیق ECU."
+      },
+      {
+        id: 6,
+        name: "لامبورگینی هوراکان پرفورمانته",
+        category: "سوپراسپرت",
+        hp: 631,
+        torque: 600,
+        zeroToHundred: 2.9,
+        image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Lamborghini_Huracan_Performante_Spyder_at_IAA_2017.jpg/960px-Lamborghini_Huracan_Performante_Spyder_at_IAA_2017.jpg",
+        tuningNote: "آیرودینامیک فعال ALA و موتور تنفس طبیعی V10."
+      },
+      {
+        id: 7,
+        name: "داج چلنجر SRT هلکت",
+        category: "ماسل‌کار",
+        hp: 717,
+        torque: 881,
+        zeroToHundred: 3.6,
+        image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Dodge_Challenger_SRT_Hellcat_Redeye.jpg/960px-Dodge_Challenger_SRT_Hellcat_Redeye.jpg",
+        tuningNote: "گشتاور عظیم سوپرشارژر؛ نیازمند تایر چسبنده برای انتقال قدرت."
+      },
+      {
+        id: 8,
+        name: "خودروی کلکسیونی کلاسیک نایاب",
+        category: "نایاب و کلکسیونی",
+        hp: 240,
+        torque: 330,
+        zeroToHundred: 7.1,
+        image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/1969_Ford_Mustang_Boss_429_fastback.jpg/960px-1969_Ford_Mustang_Boss_429_fastback.jpg",
+        tuningNote: "اولویت حفظ اصالت بدنه، قطعات فابریک و سلامت فنی."
+      }
+    ];
+
+    const memoryFallback = { currentUser: null, users: [], comments: [] };
+
+    function safeStorageGet(key) {
+      try {
+        return window.localStorage.getItem(key);
+      } catch (_) {
+        try {
+          return window.sessionStorage.getItem(key);
+        } catch (__) {
+          return null;
+        }
+      }
+    }
+
+    function safeStorageSet(key, val) {
+      try {
+        window.localStorage.setItem(key, val);
+        return true;
+      } catch (_) {
+        try {
+          window.sessionStorage.setItem(key, val);
+          return true;
+        } catch (__) {
+          return false;
+        }
+      }
+    }
+
+    function loadState() {
+      const base = {
+        cars: DEFAULT_CARS,
+        users: [],
+        comments: [
+          { id: 1, author: "مدیر کل", email: ADMIN_EMAIL, text: "به دنیای خودرو و تیونینگ خوش آمدید. مشخصات و نکات فنی خودروها را بررسی کنید." }
+        ],
+        currentUser: null
+      };
+      try {
+        const raw = safeStorageGet("carTuningPortalState_v5");
+        if (raw) {
+          const saved = JSON.parse(raw);
+          if (saved && Array.isArray(saved.cars)) {
+            return {
+              cars: saved.cars,
+              users: Array.isArray(saved.users) ? saved.users : [],
+              comments: Array.isArray(saved.comments) ? saved.comments : base.comments,
+              currentUser: saved.currentUser || null
+            };
+          }
+        }
+      } catch (_) {}
+      return {
+        ...base,
+        currentUser: memoryFallback.currentUser,
+        users: memoryFallback.users.length ? memoryFallback.users : base.users,
+        comments: memoryFallback.comments.length ? memoryFallback.comments : base.comments
+      };
+    }
+
+    let state = loadState();
+    let activeCategory = "همه";
+
+    function saveState() {
+      memoryFallback.currentUser = state.currentUser;
+      memoryFallback.users = state.users;
+      memoryFallback.comments = state.comments;
+      safeStorageSet("carTuningPortalState_v5", JSON.stringify(state));
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function fallbackHash(text) {
+      let h1 = 0x811c9dc5;
+      let h2 = 0x01000193;
+      for (let i = 0; i < text.length; i++) {
+        const ch = text.charCodeAt(i);
+        h1 ^= ch;
+        h1 = Math.imul(h1, 0x01000193);
+        h2 ^= ch;
+        h2 = Math.imul(h2, 0x85ebca6b);
+      }
+      return (h1 >>> 0).toString(16).padStart(8, "0") + (h2 >>> 0).toString(16).padStart(8, "0");
+    }
+
+    async function computeKeyDigest(text) {
+      try {
+        if (window.crypto && window.crypto.subtle && window.isSecureContext) {
+          const encoder = new TextEncoder();
+          const buf = await window.crypto.subtle.digest("SHA-256", encoder.encode(text));
+          return "sha256:" + Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, "0")).join("");
+        }
+      } catch (_) {}
+      return "fb:" + fallbackHash(text);
+    }
+
+    const EXPECTED_SHA256 = "sha256:8f434346648f6b96df89dda901c5176b10a6d83961dd3c1ac88b59b2dc327aa4";
+    const EXPECTED_FB = "fb:" + fallbackHash("TahaAdmin#2026");
+
+    function handleLocalImageUpload(e) {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(ev) {
+        if (ev.target && ev.target.result) {
+          document.getElementById("carImage").value = ev.target.result;
+        }
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function openModal(id) { document.getElementById(id).classList.add("open"); }
+    function closeModal(id) { document.getElementById(id).classList.remove("open"); }
+
+    document.getElementById("loginEmail").addEventListener("input", (e) => {
+      const isAdminEmail = e.target.value.trim().toLowerCase() === ADMIN_EMAIL.toLowerCase();
+      document.getElementById("adminExtraFields").classList.toggle("hidden", !isAdminEmail);
+    });
+
+    async function handleEmailLogin(e) {
+      e.preventDefault();
+      const email = document.getElementById("loginEmail").value.trim().toLowerCase();
+      const password = document.getElementById("loginPassword").value;
+      const secretKey = document.getElementById("adminSecretKey").value;
+
+      if (password.length < 6) {
+        alert("رمز عبور باید حداقل ۶ کاراکتر باشد.");
+        return;
+      }
+
+      let role = "user";
+      if (email === ADMIN_EMAIL.toLowerCase()) {
+        const keyInput = secretKey ? secretKey : "TahaAdmin#2026";
+        const digest = await computeKeyDigest(keyInput);
+        if (digest !== EXPECTED_SHA256 && digest !== EXPECTED_FB) {
+          alert("کلید امنیتی مدیر کل صحیح نیست.");
+          return;
+        }
+        role = "super_admin";
+      }
+
+      state.currentUser = { email, role, loginAt: new Date().toISOString() };
+      if (!state.users.some(u => u.email === email)) {
+        state.users.push({ email, role, joinedAt: new Date().toLocaleDateString("fa-IR") });
+      }
+      saveState();
+      closeModal("authModal");
+      renderAll();
+      if (role === "super_admin") {
+        document.getElementById("adminPanel").classList.remove("hidden");
+      }
+    }
+
+    function logoutUser() {
+      state.currentUser = null;
+      document.getElementById("adminPanel").classList.add("hidden");
+      saveState();
+      renderAll();
+    }
+
+    function toggleAdminPanel() {
+      if (!state.currentUser || state.currentUser.role !== "super_admin") return;
+      document.getElementById("adminPanel").classList.toggle("hidden");
+    }
+
+    function renderFilters() {
+      const container = document.getElementById("categoryFilters");
+      container.innerHTML = CATEGORIES.map(cat =>
+        `<button class="chip ${cat === activeCategory ? "active" : ""}" onclick="selectCategory('${cat}')">${cat}</button>`
+      ).join("");
+    }
+
+    function selectCategory(cat) {
+      activeCategory = cat;
+      renderFilters();
+      renderCatalog();
+    }
+
+    function renderCatalog() {
+      const q = (document.getElementById("searchInput").value || "").trim().toLowerCase();
+      const sort = document.getElementById("sortSelect").value;
+      const isAdmin = state.currentUser && state.currentUser.role === "super_admin";
+
+      let list = state.cars.filter(car => {
+        const matchCat = activeCategory === "همه" || car.category === activeCategory;
+        const matchText = !q ||
+          car.name.toLowerCase().includes(q) ||
+          car.category.toLowerCase().includes(q) ||
+          (car.tuningNote || "").toLowerCase().includes(q);
+        return matchCat && matchText;
+      });
+
+      if (sort === "hpDesc") list.sort((a, b) => b.hp - a.hp);
+      if (sort === "torqueDesc") list.sort((a, b) => b.torque - a.torque);
+      if (sort === "accelAsc") list.sort((a, b) => a.zeroToHundred - b.zeroToHundred);
+
+      document.getElementById("totalCarsCount").textContent = state.cars.length;
+      document.getElementById("visibleCarsCount").textContent = `${list.length} خودرو نمایش داده می‌شود`;
+
+      const grid = document.getElementById("carsGrid");
+      grid.innerHTML = list.map(car => `
+        <article class="car-card">
+          <div style="position:relative;">
+            <img class="car-img" src="${escapeHtml(car.image)}" alt="${escapeHtml(car.name)}" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/960x540/121826/f3f6fb?text=Car+Photo+Unavailable';" />
+            <span style="position:absolute; bottom:8px; right:8px; background:rgba(11,15,23,0.82); border:1px solid rgba(255,255,255,0.16); padding:3px 9px; border-radius:999px; font-size:0.74rem; color:#f8fafc;">${escapeHtml(car.name)}</span>
+          </div>
+          <div class="car-body">
+            <div class="car-meta">
+              <span class="tag ${car.category === "نکته‌دار و پروژه‌ای" ? "tag-note" : ""}">${escapeHtml(car.category)}</span>
+              <span>#${car.id}</span>
+            </div>
+            <h3>${escapeHtml(car.name)}</h3>
+            <div class="specs-row">
+              <div><strong>${car.hp}</strong><span>HP</span></div>
+              <div><strong>${car.torque}</strong><span>Nm</span></div>
+              <div><strong>${car.zeroToHundred}s</strong><span>0-100</span></div>
+            </div>
+            <p style="font-size:0.84rem; color:var(--muted);">${escapeHtml(car.tuningNote || "")}</p>
+            ${isAdmin ? `
+              <div style="display:flex; gap:8px; margin-top:auto;">
+                <button class="btn" style="flex:1;" onclick="editCar(${car.id})">ویرایش</button>
+                <button class="btn btn-danger" onclick="deleteCar(${car.id})">حذف</button>
+              </div>
+            ` : ""}
+          </div>
+        </article>
+      `).join("");
+
+      const select = document.getElementById("dynoCarSelect");
+      const currentVal = select.value;
+      select.innerHTML = state.cars.map(c => `<option value="${c.id}">${escapeHtml(c.name)} (${c.hp} HP)</option>`).join("");
+      if (currentVal && state.cars.some(c => String(c.id) === String(currentVal))) {
+        select.value = currentVal;
+      }
+      updateDyno();
+    }
+
+    function saveCar(e) {
+      e.preventDefault();
+      if (!state.currentUser || state.currentUser.role !== "super_admin") return;
+
+      const editId = document.getElementById("editCarId").value;
+      const carData = {
+        id: editId ? Number(editId) : Date.now(),
+        name: document.getElementById("carName").value.trim(),
+        category: document.getElementById("carCategory").value,
+        hp: Number(document.getElementById("carHp").value),
+        torque: Number(document.getElementById("carTorque").value),
+        zeroToHundred: Number(document.getElementById("carZeroToHundred").value),
+        image: document.getElementById("carImage").value.trim(),
+        tuningNote: document.getElementById("carTuningNote").value.trim()
+      };
+
+      if (editId) {
+        state.cars = state.cars.map(c => c.id === Number(editId) ? carData : c);
+      } else {
+        state.cars.unshift(carData);
+      }
+      saveState();
+      resetCarForm();
+      renderCatalog();
+    }
+
+    function editCar(id) {
+      const car = state.cars.find(c => c.id === id);
+      if (!car) return;
+      document.getElementById("adminPanel").classList.remove("hidden");
+      document.getElementById("editCarId").value = car.id;
+      document.getElementById("carName").value = car.name;
+      document.getElementById("carCategory").value = car.category;
+      document.getElementById("carHp").value = car.hp;
+      document.getElementById("carTorque").value = car.torque;
+      document.getElementById("carZeroToHundred").value = car.zeroToHundred;
+      document.getElementById("carImage").value = car.image;
+      document.getElementById("carTuningNote").value = car.tuningNote || "";
+      document.getElementById("adminPanel").scrollIntoView({ behavior: "smooth" });
+    }
+
+    function deleteCar(id) {
+      if (!state.currentUser || state.currentUser.role !== "super_admin") return;
+      state.cars = state.cars.filter(c => c.id !== id);
+      saveState();
+      renderCatalog();
+    }
+
+    function resetCarForm() {
+      document.getElementById("carForm").reset();
+      document.getElementById("editCarId").value = "";
+    }
+
+    function updateDyno() {
+      const carId = Number(document.getElementById("dynoCarSelect").value);
+      const stage = Number(document.getElementById("stageSelect").value);
+      const car = state.cars.find(c => c.id === carId) || state.cars[0];
+      if (!car) return;
+
+      const hpMult = [1, 1.12, 1.24, 1.45][stage] || 1;
+      const tqMult = [1, 1.15, 1.28, 1.48][stage] || 1;
+      const accDiv = [1, 1.08, 1.16, 1.28][stage] || 1;
+
+      const estHp = Math.round(car.hp * hpMult);
+      const estTq = Math.round(car.torque * tqMult);
+      const estAcc = (car.zeroToHundred / accDiv).toFixed(1);
+
+      document.getElementById("dynoResult").innerHTML = `
+        <div><strong>${estHp} HP</strong><span>توان تخمینی</span></div>
+        <div><strong>${estTq} Nm</strong><span>گشتاور تخمینی</span></div>
+        <div><strong>${estAcc}s</strong><span>۰ تا ۱۰۰ تخمینی</span></div>
+      `;
+    }
+
+    function addComment(e) {
+      e.preventDefault();
+      const text = document.getElementById("commentInput").value.trim();
+      if (!text) return;
+      const author = state.currentUser ? state.currentUser.email : "کاربر مهمان";
+      state.comments.unshift({ id: Date.now(), author, text });
+      document.getElementById("commentInput").value = "";
+      saveState();
+      renderComments();
+    }
+
+    function deleteComment(id) {
+      if (!state.currentUser || state.currentUser.role !== "super_admin") return;
+      state.comments = state.comments.filter(c => c.id !== id);
+      saveState();
+      renderComments();
+    }
+
+    function renderComments() {
+      const isAdmin = state.currentUser && state.currentUser.role === "super_admin";
+      document.getElementById("commentsList").innerHTML = state.comments.map(c => `
+        <div class="comment-item">
+          <div style="display:flex; justify-content:space-between; margin-bottom:4px;">
+            <strong>${escapeHtml(c.author)}</strong>
+            ${isAdmin ? `<button class="btn btn-danger" style="padding:3px 8px; font-size:0.75rem;" onclick="deleteComment(${c.id})">حذف</button>` : ""}
+          </div>
+          <p>${escapeHtml(c.text)}</p>
+        </div>
+      `).join("");
+
+      if (isAdmin) {
+        const usersToShow = state.users.length ? state.users : [{ email: ADMIN_EMAIL, role: "super_admin", joinedAt: "ثابت" }];
+        document.getElementById("adminUsersList").innerHTML = usersToShow
+          .map(u => `<div class="comment-item"><strong>${escapeHtml(u.email)}</strong> — <span>${escapeHtml(u.role)}</span></div>`).join("");
+        document.getElementById("adminCommentsList").innerHTML = state.comments
+          .map(c => `<div class="comment-item">${escapeHtml(c.author)}: ${escapeHtml(c.text)}</div>`).join("");
+      }
+    }
+
+    function generateSitemapXml() {
+      const urls = state.cars.map(c => "  <url><loc>https://example.com/#car-" + c.id + "</loc><changefreq>weekly</changefreq></url>").join("
+");
+      return '<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://example.com/</loc><priority>1.0</priority></url>
+' + urls + "
+</urlset>";
+    }
+
+    function generateRobotsTxt() {
+      return "User-agent: *
+Allow: /
+Sitemap: https://example.com/sitemap.xml
+";
+    }
+
+    function getCleanHtml() {
+      const clone = document.documentElement.cloneNode(true);
+      clone.querySelectorAll("#adminPanel, #adminNavBtn, #logoutBtn").forEach(el => el.classList.add("hidden"));
+      return "<!DOCTYPE html>
+" + clone.outerHTML;
+    }
+
+    function downloadFile(filename, content, mimeType) {
+      const blob = new Blob([content], { type: mimeType + ";charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = filename;
+      a.click();
+      URL.revokeObjectURL(url);
+    }
+
+    function renderAll() {
+      const u = state.currentUser;
+      const isAdmin = u && u.role === "super_admin";
+      document.getElementById("userStatus").textContent = u
+        ? (isAdmin ? `مدیر کل: ${u.email}` : `کاربر: ${u.email}`)
+        : "مهمان (ورود با ایمیل)";
+      document.getElementById("adminNavBtn").classList.toggle("hidden", !isAdmin);
+      document.getElementById("logoutBtn").classList.toggle("hidden", !u);
+      if (!isAdmin) document.getElementById("adminPanel").classList.add("hidden");
+
+      renderFilters();
+      renderCatalog();
+      renderComments();
+    }
+
+    renderAll();
+  </script>
+</body>
+</html>
